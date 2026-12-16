@@ -1,0 +1,6 @@
+{
+  "name": "right-model",
+  "version": "0.1.0",
+  "description": "Picks the right Claude model and effort level for each request, in the conversation and for subagents",
+  "types": "./types/index.d.ts"
+}
